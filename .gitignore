@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Script output (generated at runtime — see README "Output files")
+snyk_export_for_jira_*.csv
+snyk_filtered_for_jira_*.csv
+snyk_jira_action_log_*.csv
+*.csv
+
+# Snyk data dumps (may contain sensitive vulnerability/asset data — never commit)
+ignored_issues.json
+group_ignored_issues.json
+group_resolved_ignored_issues.json
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets — credentials must come from environment variables, never files
+.env
+*.env
