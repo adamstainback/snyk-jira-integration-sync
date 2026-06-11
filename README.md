@@ -4,6 +4,17 @@ A Python script that exports Snyk issues via the Snyk REST Export API, creates J
 
 This script is intentionally a **logic outline** — a working reference implementation you can adapt, extend, or schedule to fit your specific workflow.
 
+> [!WARNING]
+> **Proof-of-concept / reference implementation — not production-ready.**
+> This demonstrates how Snyk's APIs can be composed into an automation pattern.
+> It is **not** an official Snyk-supported tool or product feature, and should be
+> reviewed, tested, and hardened before use in any customer or production
+> environment.
+>
+> **Support boundary:** this exists to bootstrap automation and reduce field
+> friction. Long-term ownership and maintenance of the resulting automation
+> should remain with the adopting engineering team.
+
 ---
 
 ## Repo layout
